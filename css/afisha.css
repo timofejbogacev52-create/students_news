@@ -1,0 +1,12 @@
+.afisha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.afisha-card {
+  flex: 1 1 220px;
+  /* рамка/бейдж — цвет из README команды */
+}

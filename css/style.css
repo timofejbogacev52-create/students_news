@@ -1,0 +1,8 @@
+.team {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.person .role {
+  /* цвет из README команды */
+}
