@@ -6,7 +6,38 @@
   margin: 0;
   padding: 0;
 }
+
 .afisha-card {
   flex: 1 1 220px;
-  /* рамка/бейдж — цвет из README команды */
+  margin: 0;
+  padding: 16px;
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #f0e0d3;
+  border-top: 4px solid #ff8c42;
+}
+
+.afisha-card .when {
+  display: block;
+  font-weight: 700;
+  color: #b84a2a;
+  margin-bottom: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.afisha-card h2 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.afisha-card .kind {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #3d1426;
+  color: #fdf6f0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
 }
