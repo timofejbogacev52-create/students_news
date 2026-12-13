@@ -1,16 +1,48 @@
-<header class="site-header">
-  <a class="logo" href="index.html">СИГНАЛ <span>FM</span></a>
-  <nav class="site-nav" aria-label="Разделы сайта">
-    <a href="index.html">О проекте</a>
-    <a href="afisha.html">Афиша</a>
-    <!-- если команда из 3: -->
-    <a href="team.html">Редакция</a>
-  </nav>
-</header>
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Афиша — Сигнал</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/afisha.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">СИГНАЛ <span>FM</span></a>
+      <nav class="site-nav" aria-label="Разделы сайта"> 
+        <a href="index.html">О проекте</a>
+        <a href="afisha.html" aria-current="page">Афиша</a> 
+        <a href="team.html">Редакция</a>
+      </nav>
+    </header>
 
-<!-- … ваш main … -->
+    <main class="site-main">
+      <h1>Афиша выпусков</h1> 
+      <p class="lead">Ближайшие записи и публикации медиацентра.</p>
 
-<footer class="site-footer">
-  <p>© 2026 · Медиацентр «Сигнал»</p>
-  <p>Учебный сайт · ОП.04</p>
-</footer>
+      <ul class="afisha">
+        <li class="afisha-card">
+          <span class="when">12 дек · 09:30</span>
+          <h2>Утро в колледже</h2>
+          <span class="kind">подкаст</span>
+        </li>
+        <li class="afisha-card">
+          <span class="when">14 дек · 16:00</span>
+          <h2>Обзор хакатона</h2>
+          <span class="kind">видео</span>
+        </li>
+        <li class="afisha-card">
+          <span class="when">18 дек · 12:15</span>
+          <h2>День открытых дверей</h2>
+          <span class="kind">новости</span>
+        </li>
+      </ul>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 · Медиацентр «Сигнал»</p>
+      <p>Страница роли B · feature/b-afisha</p>
+    </footer>
+  </body>
+</html>
