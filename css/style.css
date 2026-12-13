@@ -28,3 +28,95 @@ a {
   background: #3d1426;
   color: #fdf6f0;
 }
+.logo {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #ff8c42;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.site-nav a {
+  color: #f5d5c0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.site-nav a:hover,
+.site-nav a:focus,
+.site-nav a[aria-current="page"] {
+  color: #ff8c42;
+}
+.site-main {
+  flex: 1;
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 28px 20px 36px;
+}
+
+.site-main h1 {
+  margin: 0 0 8px;
+  font-size: 1.75rem;
+}
+
+.lead {
+  margin: 0 0 24px;
+  color: #6b5b5b;
+  max-width: 42rem;
+}
+
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.feature {
+  flex: 1 1 200px;
+  margin: 0;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #f0e0d3;
+  border-radius: 12px;
+}
+
+.feature h2 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  color: #3d1426;
+}
+
+.feature p {
+  margin: 0;
+  color: #6b5b5b;
+  font-size: 0.95rem;
+}
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 14px 20px;
+  background: #3d1426;
+  color: #d4b8a8;
+  font-size: 0.95rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
